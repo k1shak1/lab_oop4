@@ -1,0 +1,1 @@
+/usr/local/bin/c++  -Wall -Wextra -pedantic CMakeFiles/simple_tests.dir/tests/test_figures_simple.cpp.o -o simple_tests 

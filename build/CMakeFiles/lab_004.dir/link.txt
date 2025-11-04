@@ -1,0 +1,1 @@
+/usr/local/bin/c++  -Wall -Wextra -pedantic CMakeFiles/lab_004.dir/src/main.cpp.o -o lab_004 
